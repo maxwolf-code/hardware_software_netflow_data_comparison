@@ -1,0 +1,36 @@
+
+# Dataset Splits
+
+'../../Datasets/HW-VM-Comparision/sw_1.csv'
+'../../Datasets/HW-VM-Comparision/sw_2.csv'
+'../../Datasets/HW-VM-Comparision/hw_1.csv'
+'../../Datasets/HW-VM-Comparision/hw_2.csv'
+
+
+
+python3 netflow_classification/classification.py --ds1 "" --ds2 ""  
+
+# Bash Commands
+python3 netflow_classification/classification.py --ds1 '../../Datasets/HW-VM-Comparision/sw_1.csv' --ds2 '../../Datasets/HW-VM-Comparision/sw_1.csv'
+python3 netflow_classification/classification.py --ds1 '../../Datasets/HW-VM-Comparision/sw_1.csv' --ds2 '../../Datasets/HW-VM-Comparision/sw_2.csv'
+python3 netflow_classification/classification.py --ds1 '../../Datasets/HW-VM-Comparision/sw_1.csv' --ds2 '../../Datasets/HW-VM-Comparision/hw_1.csv'
+python3 netflow_classification/classification.py --ds1 '../../Datasets/HW-VM-Comparision/sw_1.csv' --ds2 '../../Datasets/HW-VM-Comparision/hw_2.csv'
+
+python3 netflow_classification/classification.py --ds1 '../../Datasets/HW-VM-Comparision/sw_2.csv' --ds2 '../../Datasets/HW-VM-Comparision/sw_1.csv'
+python3 netflow_classification/classification.py --ds1 '../../Datasets/HW-VM-Comparision/sw_2.csv' --ds2 '../../Datasets/HW-VM-Comparision/sw_2.csv'
+python3 netflow_classification/classification.py --ds1 '../../Datasets/HW-VM-Comparision/sw_2.csv' --ds2 '../../Datasets/HW-VM-Comparision/hw_1.csv'
+python3 netflow_classification/classification.py --ds1 '../../Datasets/HW-VM-Comparision/sw_2.csv' --ds2 '../../Datasets/HW-VM-Comparision/hw_2.csv'
+
+python3 netflow_classification/classification.py --ds1 '../../Datasets/HW-VM-Comparision/hw_1.csv' --ds2 '../../Datasets/HW-VM-Comparision/sw_1.csv'
+python3 netflow_classification/classification.py --ds1 '../../Datasets/HW-VM-Comparision/hw_1.csv' --ds2 '../../Datasets/HW-VM-Comparision/sw_2.csv'
+python3 netflow_classification/classification.py --ds1 '../../Datasets/HW-VM-Comparision/hw_1.csv' --ds2 '../../Datasets/HW-VM-Comparision/hw_1.csv'
+python3 netflow_classification/classification.py --ds1 '../../Datasets/HW-VM-Comparision/hw_1.csv' --ds2 '../../Datasets/HW-VM-Comparision/hw_2.csv'
+
+python3 netflow_classification/classification.py --ds1 '../../Datasets/HW-VM-Comparision/hw_2.csv' --ds2 '../../Datasets/HW-VM-Comparision/sw_1.csv'
+python3 netflow_classification/classification.py --ds1 '../../Datasets/HW-VM-Comparision/hw_2.csv' --ds2 '../../Datasets/HW-VM-Comparision/sw_2.csv'
+python3 netflow_classification/classification.py --ds1 '../../Datasets/HW-VM-Comparision/hw_2.csv' --ds2 '../../Datasets/HW-VM-Comparision/hw_1.csv'
+python3 netflow_classification/classification.py --ds1 '../../Datasets/HW-VM-Comparision/hw_2.csv' --ds2 '../../Datasets/HW-VM-Comparision/hw_2.csv'
+
+
+
+

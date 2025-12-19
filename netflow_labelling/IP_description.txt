@@ -1,0 +1,36 @@
+[192.168.40.0/24] Monitoring Network (floating)
+1 = LAN Interface Monitoring Router
+5 = Debugging VM
+10 = Monitoring Interface Company Router
+11 = Monitoring Interface Extranet Router
+106 = Company DMZ Application Server (DMZ Srv001)
+107 = Company DMZ Data Server (DMZ Srv002)
+108 = Extranet Peertube Server (Ext Srv001)
+109 = Extranet Mail and Humhub Server (Ext Srv002)
+110 = Monitoring Server
+111 = Windows Client 001
+113 = Company DMZ OSSEC Server (DMZ Srv003)
+114 = Windows Client 002
+115 = Windows Client 003
+116 = Windows Client 004
+117 = Windows Client 005
+
+
+[192.168.30.0/24] Extranet
+1 = LAN Interface Extranet Router
+10 = WAN Interface Company Router
+11 = Extranet Peertube Server (Ext Srv001)
+12 = Extranet Mail and Humhub Server (Ext Srv002)
+
+[192.168.20.0/24] DMZ Company
+1 = DMZ Interface Company Router
+xxx 10 = Debugging VM
+101 = Company DMZ Application Server (DMZ Srv001)
+102 = Company DMZ Data Server (DMZ Srv002)
+104 = Company DMZ OSSEC Server (DMZ Srv003)
+
+[192.168.10.0/24] Intranet Company
+1 = Router
+xxx 10 = Debugging VM
+100 = Windows Client 001
+

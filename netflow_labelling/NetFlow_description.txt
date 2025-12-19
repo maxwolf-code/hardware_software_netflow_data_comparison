@@ -1,0 +1,62 @@
+COMMAND: 
+nfdump -b -R  netflow/ -o  "fmt: %ts, %sa, %sp, %da, %dp, %pr, %flg, %ibyt, %obyt, %ipkt, %opkt, %td, %fl, %bps, %pps, %bpp"  > nfdump_bi_netflows_sim23.csv
+
+%ts       Start Time - first seen
+%sa       Source Address
+%da       Destination Address
+%sp       Source Port
+%dp       Destination Port
+%pr       Protocol
+%ibyt     Input Bytes
+%obyt     Output Bytes
+%ipkt     Input Packets
+%opkt     Output Packets
+%fl       Flows
+%flg      TCP Flags
+%td       Duration
+
+%bps      bps - bits per second
+%pps      pps - packets per second
+%bpp      bps - Bytes per package
+
+
+
+### DEFINITIONS from NFDUMP: https://manpages.ubuntu.com/manpages/jammy/en/man1/nfdump.1.html
+
+Date flow start: 
+Start time  the  flow  was  first  seen.  ISO  8601  format  including milliseconds.
+
+Duration:  Duration  of the flow in seconds and milliseconds.  If flows are aggregated,
+duration is the time span over the entire period of time from first seen to last seen.
+
+Proto: Protocol used in the connection.
+
+Src IP Addr:Port: Source IP address and source port.
+
+Dst IP Addr:Port: Destination IP address and destination port.  In case of  ICMP,  port
+is decoded as type.code.
+
+Flags: TCP flags OR-ed of the connection.
+
+Packets:  The  number of packets in this flow. If flows are aggregated, the packets are
+summed up.
+
+Bytes: The number of bytes in this flow. If flows are aggregated, the bytes are  summed
+up.
+
+pps:  The  calculated  packets  per second: number of packets / duration.  If flows are
+aggregated this results in the average pps during this period of time.
+
+bps: The calculated bits per second: 8 * number of  bytes  /  duration.  If  flows  are
+aggregated this results in the average bps during this period of time.
+
+Bpp: The calculated bytes per packet: number of bytes / number of packets. If flows are
+aggregated this results in the average bpp during this period of time.
+
+Flows: Number of flows. If flows are listed only, this number is always 1. If flows are
+aggregated, this shows the number of flows aggregated in this one record.
+
+
+
+Numbers  larger  than  1'000'000 (1000*1000), are scaled to 4 digits and one decimal digit
+including the scaling factor M, G or T for cleaner output, e.g. 923.4 M
